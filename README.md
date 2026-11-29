@@ -51,3 +51,11 @@ Machine Learning, explains what went wrong in simple English using AI, and lets 
 - `requirements.txt` — List of Python libraries needed to run the app
 
 ---
+<img width="1650" height="856" alt="Screenshot 2026-11-29 at 1 41 42 PM" src="https://github.com/user-attachments/assets/23ea794e-cdef-4920-989d-bc0571e187e5" />
+
+<img width="1651" height="859" alt="Screenshot 2026-11-29 at 1 41 55 PM" src="https://github.com/user-attachments/assets/d5111544-dbcd-4e81-8320-b57edc532d77" />
+
+<img width="1652" height="851" alt="Screenshot 2026-11-29 at 1 42 03 PM" src="https://github.com/user-attachments/assets/d682af78-1491-4162-b143-3bbeb218ef2c" />
+
+<img width="1647" height="849" alt="Screenshot 2026-11-29 at 1 47 38 PM" src="https://github.com/user-attachments/assets/804739a1-2374-4ba6-b82e-3c9509d0c0af" />
+
